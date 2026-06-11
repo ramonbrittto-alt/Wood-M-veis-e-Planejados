@@ -1,0 +1,6 @@
+{
+  "name": "Wood Móveis Planejados",
+  "description": "Móveis Planejados de Alto Padrão em Feira de Santana",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
